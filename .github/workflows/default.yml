@@ -1,5 +1,5 @@
 ---
-name: main
+name: default
 
 on:
   push:
